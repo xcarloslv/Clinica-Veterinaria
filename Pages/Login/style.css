@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#Login-Main-Page {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    position: relative;
+    overflow: hidden;
+    background-color: #fdf5e6; 
+}
+
+
+#Login-Main-Page > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+#Login-Square {
+    background-color: white;
+    width: 90%;             
+    max-width: 400px;
+    min-height: 500px;
+    padding: 40px 20px;     
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+
+#Login-Header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+#Login-Header img {
+    width: 200px;          
+    height: auto;
+    display: block;         
+    margin: 0 auto 15px auto; 
+}
+
+#Login-Header h2 {
+    color: #5D4037;
+    font-size: 24px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+#Login-Header h4 {
+    color: #8D6E63;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+}
+
+#Login-Form {
+    width: 100%;
+    height: 100%;
+}
+#Login-Form form{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+#Form{
+    gap: 1rem;
+}
+#Login-Input{
+    width: 100%;
+    height: 55px; 
+    border-radius: 12px; 
+    background-color: #F8EFE8;
+    padding:  1.2rem;
+    color: #5D4037;
+    font-size: 1rem;
+    border: 1px solid transparent; 
+}
+#Login-Btn{
+    background-color: #8a6458;
+    border: 1px solid transparent; 
+    color: white;
+    padding: .65rem;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 1.3rem;
+}
