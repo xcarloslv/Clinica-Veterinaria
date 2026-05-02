@@ -1,0 +1,129 @@
+:root {
+    --cafe: #8D6E63;
+    --beige: #FAF3EF;
+    --blanco: #FFFFFF;
+    --gris: #757575;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body {
+    background-color: var(--beige);
+    background-image: url('../../Assets/Images/Background-Login.png');
+    background-size: 400px;
+}
+
+.contenedor-principal { display: flex; min-height: 100vh; }
+
+/* Barra Lateral */
+.barra-lat {
+    width: 240px;
+    background: var(--blanco);
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    flex-shrink: 0;
+}
+
+.logo img { width: 140px; margin-bottom: 20px; }
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    color: var(--gris);
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.item:hover, .item.active { background: var(--cafe); color: white; }
+
+/* Contenido Principal */
+.contenido { 
+    flex-grow: 1; 
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.encabezado {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.perfil { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+
+.bienvenida { margin-bottom: 25px; }
+
+.rejilla-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.icono-c { font-size: 24px; margin-bottom: 8px; }
+
+/* SECCIÓN TABLA AL 100% */
+.seccion-tabla {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%; /* Ocupa todo el ancho */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.tabla-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+th { color: var(--gris); font-weight: 600; font-size: 14px; }
+
+.estado {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.pendiente { background: #FFE0B2; color: #E65100; }
+.ok { background: #C8E6C9; color: #2E7D32; }
+
+.btn-ver {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-ver:hover { background: #f5f5f5; }
