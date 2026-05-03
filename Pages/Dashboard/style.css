@@ -54,6 +54,28 @@ body {
     color: white; 
 }
 
+/* Reglas automáticas para todos los iconos */
+.item::before {
+    content: "";
+    width: 20px;
+    height: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0; /* Evita que el icono se aplaste */
+}
+
+/* Clases específicas para cada icono */
+.ic-dashboard::before  { background-image: url('../../Assets/Icons/dashboard.png'); }
+.ic-clientes::before   { background-image: url('../../Assets/Icons/clientes.png'); }
+.ic-mascotas::before   { background-image: url('../../Assets/Icons/mascotas.png'); }
+.ic-citas::before      { background-image: url('../../Assets/Icons/citas.png'); }
+.ic-historial::before  { background-image: url('../../Assets/Icons/historial.png'); }
+.ic-inventario::before { background-image: url('../../Assets/Icons/inventario.png'); }
+.ic-facturacion::before { background-image: url('../../Assets/Icons/facturacion.png'); }
+.ic-usuarios::before   { background-image: url('../../Assets/Icons/usuarios.png'); }
+
+
 /* --- CONTENIDO PRINCIPAL Y HEADER --- */
 .contenido { 
     flex-grow: 1; 
