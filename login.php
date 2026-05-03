@@ -7,7 +7,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $pass = $_POST['Password'];
 
     // Consultar la tabla 'usuarios' buscando coincidencia exacta
-    $sql = "SELECT * FROM usuarios WHERE username = '$user' AND password = '$pass'";
+    $sql = "SELECT * FROM usuarios WHERE usuario = '$user' AND password = '$pass'";
+
     $resultado = mysqli_query($conexion, $sql);
 
     if (mysqli_num_rows($resultado) > 0) {

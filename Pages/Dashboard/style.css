@@ -8,6 +8,7 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
 
+/*Fondo*/
 body {
     background-color: var(--beige);
     background-image: url('../../Assets/Images/Background-Login.png');
@@ -20,7 +21,7 @@ body {
     width: 100%; 
 }
 
-/* --- BARRA LATERAL --- */
+/*Barra Opciones*/
 .barra-lat {
     width: 260px;
     background: var(--blanco);
@@ -34,6 +35,7 @@ body {
     margin-bottom: 25px; 
 }
 
+/*Items Barra*/
 .item {
     display: flex;
     align-items: center;
