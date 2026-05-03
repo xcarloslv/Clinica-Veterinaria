@@ -3,30 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VetCare - Dashboard</title>
+    <title>VetCare - Panel Principal</title>
+    <!-- Asegúrate de que este estilo.css exista en la misma carpeta y tenga los estilos globales -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="contenedor-principal">
+        <!-- Barra Lateral de Navegación (FIJA) -->
         <aside class="barra-lat">
             <div class="logo">
                 <img src="../../Assets/Images/Logo.png" alt="VetCare">
             </div>
             <nav class="menu">
-                <a href="#" class="item activo"><span>🏠</span> Dashboard</a>
-                <a href="#" class="item"><span>👥</span> Clientes</a>
-                <a href="#" class="item"><span>🐾</span> Mascotas</a>
-                <a href="#" class="item"><span>📅</span> Citas</a>
-                <a href="#" class="item"><span>📋</span> Historial</a>
+                <a href="../Dashboard/Dashboard.html" class="item active" id="menu-dashboard"><span>🏠</span> Dashboard</a>
+                <!-- Mantenemos el href original, el JS se encarga de detenerlo -->
+                <a href="../Clientes/Clientes.html" class="item" id="menu-clientes"><span>👥</span> Clientes</a>
+                <a href="../Mascotas/Mascotas.html" class="item" id="menu-mascotas"><span>🐾</span> Mascotas</a>
+                <a href="../Citas/Citas.html" class="item" id="menu-citas"><span>📅</span> Citas</a>                <a href="#" class="item"><span>📋</span> Historial Médico</a>
                 <a href="#" class="item"><span>📦</span> Inventario</a>
-                <a href="#" class="item"><span>💰</span> Facturas</a>
+                <a href="#" class="item"><span>💰</span> Facturación</a>
                 <a href="#" class="item"><span>👤</span> Usuarios</a>
-                <a href="#" class="item"><span>📈</span> Reportes</a>
-                <a href="#" class="item"><span>⚙️</span> Ajustes</a>
             </nav>
         </aside>
 
-        <main class="contenido">
+        <!-- Área de Contenido Principal (DINÁMICA) -->
+        <!-- JS sobreescribirá TODO lo que esté dentro de este <main> -->
+        <main class="contenido" id="contenedor-principal">
             <header class="encabezado">
                 <div class="perfil">
                     <strong>Administrador</strong>
@@ -43,29 +45,18 @@
                 <div class="tarjeta">
                     <div class="icono-c">📅</div>
                     <p>Citas del día</p>
-                    <h3>12</h3>
+                    <h3 id="stat-citas">0</h3> <!-- ID añadido -->
                 </div>
                 <div class="tarjeta">
-                    <div class="icono-c">👥</div>
-                    <p>Clientes</p>
-                    <h3>45</h3>
-                </div>
-                <div class="tarjeta">
-                    <div class="icono-c">🐾</div>
-                    <p>Mascotas</p>
-                    <h3>60</h3>
-                </div>
-                <div class="tarjeta">
-                    <div class="icono-c">📦</div>
-                    <p>Inventario</p>
-                    <h3>23</h3>
+                    <div class="icono-c">⚠️</div>
+                    <p>Alertas próximas</p>
+                    <h3 id="stat-alertas">0</h3>
                 </div>
             </section>
 
             <section class="seccion-tabla">
                 <div class="tabla-header">
                     <h2><span>📅</span> Citas próximas</h2>
-                    <button class="btn-ver">Ver todas</button>
                 </div>
                 <table>
                     <thead>
@@ -73,23 +64,20 @@
                             <th>Hora</th>
                             <th>Mascota</th>
                             <th>Cliente</th>
-                            <th>Veterinario</th>
                             <th>Estado</th>
                         </tr>
                     </thead>
-                    <tbody>
+                    <tbody id="tbody-citas-dashboard">
                         <tr>
                             <td>09:00 AM</td>
                             <td>Firulais</td>
                             <td>Juan Pérez</td>
-                            <td>Dra. Laura</td>
                             <td><span class="estado pendiente">Pendiente</span></td>
                         </tr>
                         <tr>
                             <td>10:30 AM</td>
                             <td>Luna</td>
                             <td>María López</td>
-                            <td>Dr. Carlos</td>
                             <td><span class="estado ok">Confirmada</span></td>
                         </tr>
                     </tbody>
@@ -97,5 +85,7 @@
             </section>
         </main>
     </div>
+    <!-- Vinculamos el JS corregido -->
+    <script src="script.js"></script>
 </body>
 </html>

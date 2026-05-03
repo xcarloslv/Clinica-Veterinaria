@@ -1,0 +1,36 @@
+<section class="titulo-seccion">
+    <h1>Gestión de Citas</h1>
+    <p>Organiza la agenda y el seguimiento de consultas médicas.</p>
+</section>
+
+<!-- Barra de Acciones de Citas -->
+<div class="barra-acciones">
+    <div class="busqueda">
+        <input type="text" placeholder="Buscar por fecha, cliente o mascota...">
+        <span>🔍</span>
+    </div>
+    <button class="btn-agregar"><span>+</span> Agendar Nueva Cita</button>
+</div>
+
+<!-- Tabla de Citas -->
+<section class="seccion-tabla">
+    <div class="tabla-header">
+        <h2>Agenda de Citas</h2>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Fecha</th>
+                <th>Hora</th>
+                <th>Mascota</th>
+                <th>Cliente</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <!-- El ID debe ser exacto para que el JS lo encuentre -->
+        <tbody id="tbody-citas-completo">
+            <!-- Los datos de la base de datos se cargarán aquí automáticamente -->
+        </tbody>
+    </table>
+</section>

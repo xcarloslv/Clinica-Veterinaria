@@ -1,0 +1,31 @@
+<section class="titulo-seccion">
+    <h1>Gestión de Clientes</h1>
+    <p>Administra la información de los dueños de mascotas.</p>
+</section>
+
+<div class="barra-acciones">
+    <div class="busqueda">
+        <input type="text" placeholder="Buscar cliente...">
+        <span>🔍</span>
+    </div>
+    <button class="btn-agregar"><span>+</span> Agregar cliente</button>
+</div>
+
+<!-- Tabla de Clientes -->
+<section class="seccion-tabla">
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Teléfono</th>
+                <th>Correo electrónico</th>
+                <th>Dirección</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <!-- Añadimos el id="tbody-clientes" para la carga dinámica -->
+        <tbody id="tbody-clientes">
+            <!-- Los datos se cargarán aquí desde el script.js -->
+        </tbody>
+    </table>
+</section>

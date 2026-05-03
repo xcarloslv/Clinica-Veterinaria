@@ -1,0 +1,48 @@
+<!-- Pages/Mascotas/Mascotas.html -->
+<!-- ESTO ES UN FRAGMENTO HTML PARA LA SPA -->
+
+<section class="titulo-seccion">
+    <h1>Gestión de Mascotas</h1>
+    <p>Administra la información de los pacientes de la clínica.</p>
+</section>
+
+<!-- Barra de Acciones de Mascotas -->
+<div class="barra-acciones">
+    <div class="busqueda">
+        <input type="text" placeholder="Buscar mascota o dueño...">
+        <span>🔍</span>
+    </div>
+    <button class="btn-agregar"><span>+</span> Registrar mascota</button>
+</div>
+
+<!-- Tabla de Mascotas -->
+<section class="seccion-tabla">
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Especie</th>
+                <th>Raza</th>
+                <th>Edad</th>
+                <th>Peso</th>
+                <th>Dueño (Cliente)</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tbody-mascotas">
+            <tr>
+
+                <td>
+                    <button class="btn-edit">✏️</button>
+                    <button class="btn-delete">🗑️</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button class="btn-edit">✏️</button>
+                    <button class="btn-delete">🗑️</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
