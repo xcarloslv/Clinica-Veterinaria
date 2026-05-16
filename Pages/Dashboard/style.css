@@ -239,3 +239,86 @@ th { color: var(--gris); font-size: 14px; text-transform: uppercase; font-weight
     border-radius: 8px; 
     cursor: pointer; 
 }
+
+.lista-sugerencias {
+    position: absolute;
+    background: white;
+    border: 1px solid #ddd;
+    width: 100%;
+    z-index: 100;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.item-sugerencia {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    color: #333; /* Color de texto para que sea legible */
+}
+
+.item-sugerencia:hover {
+    background-color: #f8f9fa;
+    color: #000;
+}
+
+/* Asegura que el contenedor del buscador permita el posicionamiento absoluto */
+/* ================================================================
+   MENÚ DESPLEGABLE ESTILO YOUTUBE (OVERLAY FLOTANTE)
+   ================================================================ */
+.perfil {
+    position: relative; /* Clave para que la ventana flote desde aquí */
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 8px;
+    user-select: none;
+}
+
+.flecha-perfil {
+    font-size: 11px;
+    margin-left: 5px;
+    color: #8D6E63;
+}
+
+.menu-desplegable-perfil {
+    display: none; /* Controlado por JS */
+    position: absolute;
+    top: 100%; /* Sienta justo debajo de la barra sin empujarla */
+    right: 0;
+    width: 170px;
+    
+    /* CAMBIO: Blanco diferente (Grisáceo claro) para contrastar con el fondo puro */
+    background-color: #F8F9FA; 
+    border: 1px solid #D7CCC8; /* Borde café sutil */
+    border-radius: 8px;
+    
+    /* SOLUCIÓN: Sombra tridimensional para sobreponerse tipo YouTube */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18); 
+    z-index: 9999; /* Forzado al frente de cualquier alerta o tabla */
+    margin-top: 8px;
+    text-align: left;
+}
+
+.opcion-perfil {
+    padding: 12px 15px;
+    color: #5D4037;
+    font-weight: bold;
+    font-size: 13.5px;
+    border-bottom: 1px solid #EFEBE9;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.opcion-perfil:hover {
+    background-color: #EFEBE9; /* Sutil cambio de color al pasar el mouse */
+}
+
+.opcion-perfil.opcion-salir {
+    color: #C62828; /* Rojo para cerrar sesión */
+    border-bottom: none;
+}
+
+.opcion-perfil.opcion-salir:hover {
+    background-color: #FFEBEE;
+}

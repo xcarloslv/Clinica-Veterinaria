@@ -1,8 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Title</title>
-    </head>
-    <body></body>
-</html>
+<section class="titulo-seccion">
+    <h1>Historial Médico</h1>
+    <p>Busca un paciente para ver su expediente completo.</p>
+</section>
+
+<div class="barra-acciones">
+    <div class="contenedor-buscador">
+    <div class="busqueda">
+        <input type="text" id="input-busqueda-paciente" placeholder="Escribe el nombre de la mascota..." onkeyup="buscarPacienteHistorial()">
+        <span>🔍</span>
+    </div>
+    <div id="lista-sugerencias" class="lista-sugerencias"></div>
+</div>
+</div>
+
+<section class="seccion-tabla">
+    <div id="nombre-paciente-seleccionado" style="margin-bottom: 15px; font-weight: bold; color: #2c3e50;"></div>
+    <table>
+        <thead>
+            <tr>
+                <th>Fecha</th>
+                <th>Diagnóstico</th>
+                <th>Tratamiento</th>
+                <th>Observaciones</th>
+            </tr>
+        </thead>
+        <tbody id="tbody-historial">
+            <tr>
+                <td colspan="4" style="text-align:center; padding: 30px; color: #999;">
+                    Usa el buscador de arriba para encontrar una mascota.
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>

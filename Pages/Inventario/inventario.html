@@ -1,8 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Title</title>
-    </head>
-    <body></body>
-</html>
+<section class="titulo-seccion">
+    <h1>Inventario de Suministros</h1>
+    <p>Control de stock, medicamentos y productos de la clínica.</p>
+</section>
+
+<div class="barra-acciones">
+    <div class="busqueda">
+    <input type="text" id="input-busqueda-inventario" placeholder="Buscar producto o categoría..." onkeyup="buscarEnInventario()">
+    <span>🔍</span>
+</div>
+    <button class="btn-agregar"><span>+</span> Agregar Producto</button>
+</div>
+
+<section class="seccion-tabla">
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Stock</th>
+                <th>U. Medida</th>
+                <th>Precio Venta</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tbody-inventario">
+            </tbody>
+    </table>
+</section>

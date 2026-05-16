@@ -1,8 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Title</title>
-    </head>
-    <body></body>
-</html>
+<div class="modulo-contenedor">
+    <header class="encabezado-modulo" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+        <div>
+            <h1 style="color: #5D4037; margin: 0;">👥 Gestión de Usuarios</h1>
+            <p style="color: #777; margin: 5px 0 0 0;">Administración de credenciales y roles del personal clínico.</p>
+        </div>
+        <button class="btn-agregar" style="background: #8D6E63; color: white; border: none; padding: 12px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; transition: background 0.2s;">+ Nuevo Usuario</button>
+    </header>
+
+    <section class="seccion-tabla" style="background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+        <table style="width: 100%; border-collapse: collapse; text-align: left;">
+            <thead>
+                <tr style="border-bottom: 2px solid #EFEBE9; color: #5D4037;">
+                    <th style="padding: 15px;">NOMBRE COMPLETO</th>
+                    <th style="padding: 15px;">USUARIO DE ACCESO</th>
+                    <th style="padding: 15px;">ROL ASIGNADO</th>
+                    <th style="padding: 15px;">ACCIONES</th>
+                </tr>
+            </thead>
+            <tbody id="tbody-usuarios">
+                <tr>
+                    <td colspan="4" style="text-align: center; padding: 30px; color: #999;">Cargando lista de personal...</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</div>

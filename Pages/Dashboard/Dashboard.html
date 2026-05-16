@@ -20,8 +20,8 @@
                 <a href="../Mascotas/Mascotas.html" class="item ic-mascotas" id="menu-mascotas"><span>Mascotas</span></a>
                 <a href="../Citas/Citas.html" class="item ic-citas" id="menu-citas"><span>Citas</span></a>
                 <a href="../Historial/Historial-Medico.html" class="item ic-historial" id="menu-historial"><span>Historial Médico</span></a>
-                <a href="../Inventario/inventario.html" class="item ic-inventario" id="menu-inventario"><span>Inventario</span></a>
-                <a href="../Facturacion/factuacion.html" class="item ic-facturacion" id="menu-facturacion"><span>Facturación</span></a>
+                <a href="../Inventario/Inventario.html" class="item ic-inventario" id="menu-inventario"><span>Inventario</span></a>
+                <a href="../Facturacion/Facturacion.html" class="item ic-facturacion" id="menu-facturacion"><span>Facturación</span></a>
                 <a href="../Usuarios/usuario.html" class="item ic-usuarios" id="menu-usuarios"><span>Usuario</span></a>
             </nav>
         </aside>
@@ -30,12 +30,16 @@
         <!-- JS sobreescribirá TODO lo que esté dentro de este <main> -->
         <main class="contenido" id="contenedor-principal">
             <header class="encabezado">
-                <div class="perfil">
+                <div class="perfil" onclick="toggleMenuPerfil(event)">
                     <strong>Administrador</strong>
-                    <span>▼</span>
+                    <span class="flecha-perfil">▼</span>
+                    
+                    <div id="menu-desplegable-perfil" class="menu-desplegable-perfil">
+                        <div onclick="irAMiPerfil()" class="opcion-perfil">👤 Mi Perfil</div>
+                        <div onclick="cerrarSesionSistema()" class="opcion-perfil opcion-salir">🚪 Cerrar Sesión</div>
+                    </div>
                 </div>
             </header>
-
             <section class="bienvenida">
                 <h1>¡Bienvenido!</h1>
                 <p>Resumen general de tu clínica.</p>
