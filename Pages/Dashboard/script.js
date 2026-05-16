@@ -48,12 +48,44 @@ function cargarClientesDesdeBD() {
 }
 
 function agregarNuevoCliente() {
-    const nombre = prompt("Nombre completo del cliente:");
-    if (!nombre) return; 
+    // Reemplazamos los prompt() viejos por un modal estructurado con los estilos de VetCare
+    const modalHTML = `
+        <div id="modal-cliente" style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); display:flex; justify-content:center; align-items:center; z-index:1000; backdrop-filter: blur(2px);">
+            <div style="background:#FAF3EF; padding:30px; border-radius:15px; width:400px; border: 2px solid #8D6E63; box-shadow: 0 15px 35px rgba(0,0,0,0.3);">
+                <h2 style="color:#5D4037; margin-bottom:20px; text-align:center;">👤 Registrar Nuevo Cliente</h2>
+                
+                <label style="display:block; margin-bottom:5px; color:#5D4037; font-weight:bold;">Nombre Completo:</label>
+                <input type="text" id="reg-cliente-nombre" placeholder="Ej: Juan Pérez López" style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px; border:1px solid #D7CCC8;">
 
-    const telefono = prompt("Teléfono:");
-    const email = prompt("Correo electrónico:");
-    const direccion = prompt("Dirección:");
+                <label style="display:block; margin-bottom:5px; color:#5D4037; font-weight:bold;">Teléfono:</label>
+                <input type="text" id="reg-cliente-tel" placeholder="Ej: 8180123456" style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px; border:1px solid #D7CCC8;">
+
+                <label style="display:block; margin-bottom:5px; color:#5D4037; font-weight:bold;">Correo Electrónico:</label>
+                <input type="email" id="reg-cliente-email" placeholder="Ej: juan.perez@gmail.com" style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px; border:1px solid #D7CCC8;">
+
+                <label style="display:block; margin-bottom:5px; color:#5D4037; font-weight:bold;">Dirección Residencial:</label>
+                <input type="text" id="reg-cliente-dir" placeholder="Ej: Col. Centro, Guadalupe" style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px; border:1px solid #D7CCC8;">
+
+                <div style="margin-top:25px; display:flex; justify-content:space-between; gap:10px;">
+                    <button onclick="document.getElementById('modal-cliente').remove()" style="flex:1; background:#D7CCC8; color:#5D4037; border:none; padding:12px; border-radius:8px; cursor:pointer; font-weight:bold;">Cancelar</button>
+                    <button onclick="guardarClienteBD()" style="flex:1; background:#8D6E63; color:white; border:none; padding:12px; border-radius:8px; cursor:pointer; font-weight:bold;">Guardar Cliente</button>
+                </div>
+            </div>
+        </div>
+    `;
+    document.body.insertAdjacentHTML('beforeend', modalHTML);
+}
+function guardarClienteBD() {
+    const nombre = document.getElementById('reg-cliente-nombre').value.trim();
+    const telefono = document.getElementById('reg-cliente-tel').value.trim();
+    const email = document.getElementById('reg-cliente-email').value.trim();
+    const direccion = document.getElementById('reg-cliente-dir').value.trim();
+
+    // Validamos en caliente que al menos capturen el nombre del dueño
+    if (!nombre) {
+        alert("El nombre completo del cliente es obligatorio.");
+        return;
+    }
 
     const formData = new FormData();
     formData.append('nombre', nombre);
@@ -69,7 +101,12 @@ function agregarNuevoCliente() {
     .then(data => {
         if (data.status === 'success') {
             alert(data.message);
-            cargarClientesDesdeBD(); 
+            
+            // Removemos el modal flotante de la pantalla de forma limpia
+            const modal = document.getElementById('modal-cliente');
+            if (modal) modal.remove();
+            
+            cargarClientesDesdeBD(); // Refresca la tabla asíncronamente
         } else {
             alert("Error: " + data.message);
         }
