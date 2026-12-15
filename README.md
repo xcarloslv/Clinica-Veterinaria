@@ -10,34 +10,34 @@
 
 ---
 
-## 📋 Descripción del Proyecto
+##  Descripción del Proyecto
 
 **VetCare** es una solución empresarial web construida bajo una arquitectura **SPA (Single Page Application)** ligera sin recargas de página mediante `Fetch API` y un backend modular RESTful en **PHP** conectado a **MySQL**. Permite a administradores, veterinarios y recepcionistas gestionar de forma ágil y segura propietarios, pacientes, citas, historiales médicos, suministros y comprobantes de cobro.
 
 ---
 
-## 🚀 Módulos y Características Principales
+##  Módulos y Características Principales
 
-* **🔐 Autenticación Híbrida y Gestión de Sesiones (`login.php`):**
+* ** Autenticación Híbrida y Gestión de Sesiones (`login.php`):**
   * Inicio de sesión con soporte dual mediante `password_verify()` (hashes `BCRYPT`) y compatibilidad retroactiva, gestión de sesiones PHP (`$_SESSION`), recordatorio de usuario mediante cookies (`usuario_recordado`), campos trampa anti-autocompletado y alternador de visibilidad de contraseña.
-* **📊 Dashboard Operativo en Tiempo Real:**
+* ** Dashboard Operativo en Tiempo Real:**
   * Monitoreo dinámico de métricas clave del día: conteo exacto de **citas programadas para hoy**, **alertas de inventario** bajo stock mínimo y tabla de **próximas citas** ordenadas cronológicamente (`America/Monterrey`).
-* **👥 Gestión de Clientes y 🐶 Pacientes (CRUD Relacional):**
+* ** Gestión de Clientes y  Pacientes (CRUD Relacional):**
   * Administración completa de dueños y mascotas vinculadas por llave foránea, con buscadores predictivos en tiempo real en los modales de alta/edición y borrado en cascada controlado (`delete_mascota.php`) para mantener la integridad referencial.
-* **📅 Agenda de Citas Médicas:**
+* ** Agenda de Citas Médicas:**
   * Programación, reagendamiento y seguimiento de estados (`Pendiente`, `Completada`, `Cancelada`) con autocompletado inteligente de paciente/dueño.
-* **🩺 Expediente e Historial Médico:**
+* ** Expediente e Historial Médico:**
   * Buscador instantáneo de pacientes que despliega el historial cronológico de consultas, diagnósticos, tratamientos y observaciones médicas.
-* **📦 Control de Inventario Inteligente:**
-  * Gestión de productos por categoría (`Alimento`, `Medicamento`, `Accesorio`, `Higiene`, `General`), filtrado en vivo y **alertas visuales automáticas (⚠️)** cuando el stock alcanza o baja del umbral mínimo configurado (`cantidad <= alerta_stock`).
-* **💰 Facturación y Comprobantes Digitales:**
+* ** Control de Inventario Inteligente:**
+  * Gestión de productos por categoría (`Alimento`, `Medicamento`, `Accesorio`, `Higiene`, `General`), filtrado en vivo y **alertas visuales automáticas** cuando el stock alcanza o baja del umbral mínimo configurado (`cantidad <= alerta_stock`).
+* ** Facturación y Comprobantes Digitales:**
   * Registro de cobros vinculados a cliente y paciente, con generación de **recibo/nota de venta digital** en modal y control de cancelaciones.
-* **🛡️ Administración de Usuarios y Roles:**
+* ** Administración de Usuarios y Roles:**
   * Alta, edición y revocación de accesos para el personal clínico (`Administrador`, `Veterinario`, `Recepcionista`) con cifrado de contraseñas mediante `password_hash()`.
 
 ---
 
-## 🏗️ Arquitectura del Proyecto
+##  Arquitectura del Proyecto
 
 ```text
 Clinica-Veterinaria-main/
@@ -92,7 +92,7 @@ Clinica-Veterinaria-main/
 
 ---
 
-## 🗄️ Modelo de Base de Datos (`vetcare_db`)
+##  Modelo de Base de Datos (`vetcare_db`)
 
 El sistema opera sobre **MySQL** con las siguientes entidades principales:
 
@@ -108,7 +108,7 @@ El sistema opera sobre **MySQL** con las siguientes entidades principales:
 
 ---
 
-## ⚙️ Instalación y Despliegue Local
+##  Instalación y Despliegue Local
 
 1. **Clonar el repositorio** dentro de la carpeta raíz de tu servidor local (`htdocs` en XAMPP o `www` en Laragon/WAMP):
    ```bash
@@ -127,7 +127,7 @@ El sistema opera sobre **MySQL** con las siguientes entidades principales:
 
 ---
 
-## 💡 Competencias Técnicas Demostradas (Para CV)
+##  Competencias Técnicas Demostradas (Para CV)
 
 * **Arquitectura Frontend Modular sin Frameworks:** Implementación de navegación dinámica tipo SPA inyectando fragmentos HTML vía `fetch()` y delegando eventos en JavaScript puro (`ES6+`).
 * **Desarrollo Backend & APIs RESTful en PHP:** Diseño de 25 micro-endpoints desacoplados que devuelven respuestas estructuradas en JSON (`application/json`), sanitización de entradas (`mysqli_real_escape_string`, casteo de tipos) y manejo de excepciones SQL.
@@ -135,4 +135,4 @@ El sistema opera sobre **MySQL** con las siguientes entidades principales:
 
 ---
 
-Desarrollado con 💼 por **Carlos Emanuel López Villanueva** — [LinkedIn](https://linkedin.com) | [Portafolio](https://tuportafolio.com)
+Desarrollado con 💼 por **Carlos Emanuel López Villanueva** 
